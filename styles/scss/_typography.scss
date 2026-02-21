@@ -1,0 +1,8 @@
+:root {
+  --font-family-base: "Atkinson Hyperlegible", "Segoe UI", sans-serif;
+  --font-family-heading: "Merriweather", Georgia, serif;
+  --text-base: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  --text-sm: clamp(0.9rem, 0.85rem + 0.2vw, 1rem);
+  --text-xl: clamp(1.8rem, 1.4rem + 1.2vw, 2.6rem);
+  --line-height-base: 1.6;
+}

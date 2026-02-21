@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About Story Cast mission and accessibility features." />
+    <title>Story Cast | About</title>
+    <link rel="stylesheet" href="styles/css/main.css" />
+    <script defer src="scripts/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" aria-labelledby="site-title">
+      <div class="site-header__inner">
+        <a class="site-brand" id="site-title" href="index.html">
+          <img src="images/image2.png" alt="" width="56" height="56" />
+          <span>Story Cast</span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <ul class="site-nav" role="list">
+            <li><a class="site-nav__link" href="index.html">HOME</a></li>
+            <li><a class="site-nav__link" href="story/story-1.html">STORIES</a></li>
+            <li><a class="site-nav__link site-nav__link--active" href="about.html" aria-current="page">ABOUT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="about-page">
+      <section class="about-content" aria-labelledby="about-heading">
+        <h1 id="about-heading">ABOUT STORY CAST</h1>
+
+        <h2>Our Mission</h2>
+        <p>
+          StoryCast aims to deliver engaging digital storytelling through audio and visual media.<br />
+          We prioritize accessibility, semantic structure, and inclusive design principles.<br />
+          Our goal is to create a platform where stories are immersive, usable, and available to everyone.
+        </p>
+
+        <h2>Accessibility Features</h2>
+        <ul class="feature-list" role="list">
+          <li>Captions &amp; Transcripts for All Media</li>
+          <li>Screen Reader Friendly Design</li>
+          <li>Keyboard Navigation Support</li>
+        </ul>
+
+        <h2>Get Involved</h2>
+        <p id="contact" class="contact-line">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"></path><path d="M3 7l9 7 9-7"></path></svg>
+          </span>
+          <a href="mailto:story@gmail.com">story@gmail.com</a>
+        </p>
+
+        <ul class="social-links" role="list" aria-label="Social media">
+          <li>
+            <a href="#" aria-label="Facebook">
+              <span class="icon icon--filled" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M14 8h2V5h-2c-2 0-3 1.2-3 3v2H9v3h2v6h3v-6h2.2l.4-3H14V8c0-.6.2-1 1-1z"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="LinkedIn">
+              <span class="icon icon--filled" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 9h3v9H6zM7.5 5.5A1.5 1.5 0 1 0 7.5 8a1.5 1.5 0 0 0 0-2.5zM11 9h3v1.4c.5-.9 1.4-1.6 2.9-1.6 2.4 0 3.1 1.5 3.1 4V18h-3v-4.6c0-1.2-.2-2.1-1.5-2.1s-1.6 1-1.6 2.1V18h-3z"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"></rect><circle cx="12" cy="12" r="3.5"></circle><circle cx="17.2" cy="6.8" r="1"></circle></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer site-footer--light" id="help">
+      <p>@2026 Starcast</p>
+      <nav aria-label="Footer links">
+        <ul class="footer-links" role="list">
+          <li><a href="#help">Help</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>

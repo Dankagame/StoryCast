@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Dawn Over Harbor Street cover art</title>
+  <desc id="desc">A sunrise gradient above simple building shapes and a street line.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#f0fdfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="620" cy="120" r="58" fill="#fde68a"/>
+  <rect x="90" y="220" width="120" height="160" fill="#1f2937"/>
+  <rect x="220" y="180" width="170" height="200" fill="#334155"/>
+  <rect x="400" y="200" width="140" height="180" fill="#0f172a"/>
+  <rect x="550" y="230" width="90" height="150" fill="#1e293b"/>
+  <rect x="0" y="380" width="800" height="70" fill="#111827"/>
+  <line x1="0" y1="415" x2="800" y2="415" stroke="#f8fafc" stroke-width="4" stroke-dasharray="18 16"/>
+</svg>
